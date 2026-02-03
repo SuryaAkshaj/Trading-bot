@@ -1,0 +1,6 @@
+# ─── runtime ────────────────────────────────────────────────────────────────
+requests>=2.28,<3          # HTTP client (with urllib3 retry built-in)
+click>=8.1,<9              # CLI framework
+
+# ─── development / testing ──────────────────────────────────────────────────
+pytest>=7.4,<9             # unit-test runner

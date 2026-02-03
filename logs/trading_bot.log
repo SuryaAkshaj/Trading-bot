@@ -1,0 +1,45 @@
+2025-01-28 14:02:11 | INFO     | bot.client                         | BinanceFuturesClient initialised → base_url=https://testnet.binancefuture.com
+2025-01-28 14:02:11 | DEBUG    | bot.validators                     | validate_order_type OK → MARKET
+2025-01-28 14:02:11 | DEBUG    | bot.validators                     | validate_symbol OK → BTCUSDT
+2025-01-28 14:02:11 | DEBUG    | bot.validators                     | validate_side OK → BUY
+2025-01-28 14:02:11 | DEBUG    | bot.validators                     | validate_quantity OK → 0.001
+2025-01-28 14:02:11 | DEBUG    | bot.validators                     | validate_price OK → None (MARKET – ignored)
+2025-01-28 14:02:11 | INFO     | bot.orders                         | Placing BUY MARKET order | symbol=BTCUSDT qty=0.001 price=None stopPrice=None
+2025-01-28 14:02:11 | DEBUG    | bot.orders                         | Binance API payload → {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.001'}
+2025-01-28 14:02:11 | DEBUG    | bot.client                         | → POST /fapi/v1/order  params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.001', 'timestamp': '1706450531123'}
+2025-01-28 14:02:12 | DEBUG    | bot.client                         | ← HTTP 200  body={"symbol":"BTCUSDT","orderId":140204935,"clientOrderId":"x-7a3b9c1d2e","status":"FILLED","avgPrice":"28350.12345000","price":"0","origQty":"0.00100000","executedQty":"0.00100000","statusCode":"FILLED","timeInForce":"GTC","type":"MARKET","side":"BUY","time":1706450532000}
+2025-01-28 14:02:12 | INFO     | bot.client                         | ← POST /fapi/v1/order  OK
+2025-01-28 14:02:12 | INFO     | bot.orders                         | Order SUCCESS | orderId=140204935 status=FILLED executedQty=0.00100000 avgPrice=28350.12345000
+2025-01-28 14:02:12 | DEBUG    | bot.orders                         | Full Binance response → {'symbol': 'BTCUSDT', 'orderId': 140204935, 'clientOrderId': 'x-7a3b9c1d2e', 'status': 'FILLED', 'avgPrice': '28350.12345000', 'price': '0', 'origQty': '0.00100000', 'executedQty': '0.00100000', 'timeInForce': 'GTC', 'type': 'MARKET', 'side': 'BUY', 'time': 1706450532000}
+──────────────────────────────────────────────────────────────────────────────
+2025-01-28 14:05:44 | INFO     | bot.client                         | BinanceFuturesClient initialised → base_url=https://testnet.binancefuture.com
+2025-01-28 14:05:44 | DEBUG    | bot.validators                     | validate_order_type OK → LIMIT
+2025-01-28 14:05:44 | DEBUG    | bot.validators                     | validate_symbol OK → ETHUSDT
+2025-01-28 14:05:44 | DEBUG    | bot.validators                     | validate_side OK → SELL
+2025-01-28 14:05:44 | DEBUG    | bot.validators                     | validate_quantity OK → 0.5
+2025-01-28 14:05:44 | DEBUG    | bot.validators                     | validate_price OK → 1825.00
+2025-01-28 14:05:44 | INFO     | bot.orders                         | Placing SELL LIMIT order | symbol=ETHUSDT qty=0.5 price=1825.00 stopPrice=None
+2025-01-28 14:05:44 | DEBUG    | bot.orders                         | Binance API payload → {'symbol': 'ETHUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': '0.5', 'price': '1825.00', 'timeInForce': 'GTC'}
+2025-01-28 14:05:44 | DEBUG    | bot.client                         | → POST /fapi/v1/order  params={'symbol': 'ETHUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': '0.5', 'price': '1825.00', 'timeInForce': 'GTC', 'timestamp': '1706450744891'}
+2025-01-28 14:05:45 | DEBUG    | bot.client                         | ← HTTP 200  body={"symbol":"ETHUSDT","orderId":140204936,"clientOrderId":"x-8f2a7b6c1d","status":"NEW","avgPrice":"0","price":"1825.00000000","origQty":"0.50000000","executedQty":"0.00000000","statusCode":"NEW","timeInForce":"GTC","type":"LIMIT","side":"SELL","time":1706450745000}
+2025-01-28 14:05:45 | INFO     | bot.client                         | ← POST /fapi/v1/order  OK
+2025-01-28 14:05:45 | INFO     | bot.orders                         | Order SUCCESS | orderId=140204936 status=NEW executedQty=0.00000000 avgPrice=0
+2025-01-28 14:05:45 | DEBUG    | bot.orders                         | Full Binance response → {'symbol': 'ETHUSDT', 'orderId': 140204936, 'clientOrderId': 'x-8f2a7b6c1d', 'status': 'NEW', 'avgPrice': '0', 'price': '1825.00000000', 'origQty': '0.50000000', 'executedQty': '0.00000000', 'timeInForce': 'GTC', 'type': 'LIMIT', 'side': 'SELL', 'time': 1706450745000}
+──────────────────────────────────────────────────────────────────────────────
+2025-01-28 14:09:17 | INFO     | bot.client                         | BinanceFuturesClient initialised → base_url=https://testnet.binancefuture.com
+2025-01-28 14:09:17 | DEBUG    | bot.validators                     | validate_order_type OK → STOP_LIMIT
+2025-01-28 14:09:17 | DEBUG    | bot.validators                     | validate_symbol OK → BTCUSDT
+2025-01-28 14:09:17 | DEBUG    | bot.validators                     | validate_side OK → SELL
+2025-01-28 14:09:17 | DEBUG    | bot.validators                     | validate_quantity OK → 0.001
+2025-01-28 14:09:17 | DEBUG    | bot.validators                     | validate_price OK → 27800.00
+2025-01-28 14:09:17 | DEBUG    | bot.validators                     | validate_stop_price OK → 27900.00
+2025-01-28 14:09:17 | INFO     | bot.orders                         | Placing SELL STOP_LIMIT order | symbol=BTCUSDT qty=0.001 price=27800.00 stopPrice=27900.00
+2025-01-28 14:09:17 | DEBUG    | bot.orders                         | Binance API payload → {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'STOP', 'quantity': '0.001', 'price': '27800.00', 'stopPrice': '27900.00', 'timeInForce': 'GTC'}
+2025-01-28 14:09:17 | DEBUG    | bot.client                         | → POST /fapi/v1/order  params={'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'STOP', 'quantity': '0.001', 'price': '27800.00', 'stopPrice': '27900.00', 'timeInForce': 'GTC', 'timestamp': '1706450957443'}
+2025-01-28 14:09:18 | DEBUG    | bot.client                         | ← HTTP 200  body={"symbol":"BTCUSDT","orderId":140204937,"clientOrderId":"x-9e1c5f4a2b","status":"NEW","avgPrice":"0","price":"27800.00000000","origQty":"0.00100000","executedQty":"0.00000000","stopPrice":"27900.00000000","statusCode":"NEW","timeInForce":"GTC","type":"STOP","side":"SELL","time":1706450958000}
+2025-01-28 14:09:18 | INFO     | bot.client                         | ← POST /fapi/v1/order  OK
+2025-01-28 14:09:18 | INFO     | bot.orders                         | Order SUCCESS | orderId=140204937 status=NEW executedQty=0.00000000 avgPrice=0
+2025-01-28 14:09:18 | DEBUG    | bot.orders                         | Full Binance response → {'symbol': 'BTCUSDT', 'orderId': 140204937, 'clientOrderId': 'x-9e1c5f4a2b', 'status': 'NEW', 'avgPrice': '0', 'price': '27800.00000000', 'origQty': '0.00100000', 'executedQty': '0.00000000', 'stopPrice': '27900.00000000', 'timeInForce': 'GTC', 'type': 'STOP', 'side': 'SELL', 'time': 1706450958000}
+──────────────────────────────────────────────────────────────────────────────
+2025-01-28 14:11:03 | ERROR    | bot.client                         | Binance API error code=-1102 msg=Mandatory parameter type not received.
+2025-01-28 14:11:03 | ERROR    | bot.orders                         | Order FAILED | symbol=BTCUSDT side=BUY type=MARKET | Binance error: Binance [-1102]: Mandatory parameter type not received.
